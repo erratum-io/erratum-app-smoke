@@ -7,5 +7,6 @@ def subtotal(lines: list[tuple[int, int]]) -> int:
     for price_cents, quantity in lines:
         if price_cents < 0 or quantity < 0:
             raise ValueError("prices and quantities must be nonnegative")
+        line_total = price_cents * quantity
         total += price_cents * quantity
     return total
