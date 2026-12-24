@@ -1,5 +1,7 @@
 """Price a basket in integer cents."""
 
+import math
+
 
 def subtotal(lines: list[tuple[int, int]]) -> int:
     """Sum prices multiplied by quantities, rejecting negative inputs."""
